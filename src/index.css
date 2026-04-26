@@ -1,0 +1,691 @@
+/* ── Google Fonts MUST be first ─────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ── Tailwind ────────────────────────────────────────────────────────────────── */
+@import "tailwindcss";
+
+/* ── Design Tokens ──────────────────────────────────────────────────────────── */
+@theme {
+  --color-cinered: #e50914;
+  --color-cinered-dark: #b2070f;
+  --color-cinegold: #f5c518;
+  --color-cinegold-dark: #c9a200;
+  --color-dark-900: #0a0a0f;
+  --color-dark-800: #111118;
+  --color-dark-700: #1a1a24;
+  --color-dark-600: #22222e;
+  --color-dark-500: #2e2e3e;
+  --color-dark-400: #3e3e52;
+  --color-glass: rgba(255,255,255,0.05);
+  --color-glass-border: rgba(255,255,255,0.08);
+  --font-inter: 'Inter', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+  --radius-card: 16px;
+}
+
+/* ── Base global styles ─────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0a0f;
+  color: #f1f1f1;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Custom scrollbar ───────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #111118; }
+::-webkit-scrollbar-thumb { background: #3e3e52; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #e50914; }
+
+/* ── Utility classes ────────────────────────────────────────────────────────── */
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #e50914 0%, #f5c518 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+/* ── Skeleton shimmer ───────────────────────────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -1000px 0; }
+  100% { background-position:  1000px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #1a1a24 25%, #22222e 50%, #1a1a24 75%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite linear;
+}
+
+/* ── Page transition helpers ────────────────────────────────────────────────── */
+.page-enter { opacity: 0; transform: translateY(20px); }
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+/* ── Movie card overlay ─────────────────────────────────────────────────────── */
+.movie-card-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.95) 0%,
+    rgba(0,0,0,0.4) 60%,
+    transparent 100%
+  );
+}
+
+/* ── Hero gradient overlay ──────────────────────────────────────────────────── */
+.hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(10, 10, 15, 0.95) 0%,
+    rgba(10, 10, 15, 0.7) 50%,
+    rgba(229, 9, 20, 0.15) 100%
+  );
+}
+
+/* ── Search glow ────────────────────────────────────────────────────────────── */
+.search-glow:focus-within {
+  box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.5), 0 0 30px rgba(229, 9, 20, 0.15);
+}
+
+/* ── Buttons ────────────────────────────────────────────────────────────────── */
+.btn-cinered {
+  background: linear-gradient(135deg, #e50914, #b2070f);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(229, 9, 20, 0.3);
+}
+.btn-cinered:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(229, 9, 20, 0.5);
+}
+
+/* ── Star rating ────────────────────────────────────────────────────────────── */
+.star-filled { color: #f5c518; }
+.star-empty  { color: #3e3e52; }
+
+/* ── Navbar blur ────────────────────────────────────────────────────────────── */
+.navbar-blur {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(10, 10, 15, 0.85);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ── Card shine ─────────────────────────────────────────────────────────────── */
+@keyframes card-shine {
+  0%   { left: -100%; }
+  100% { left:  200%; }
+}
+.card-shine::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 60%; height: 100%;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255,255,255,0.05),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: none;
+}
+.card-shine:hover::before { animation: card-shine 0.6s ease; }
+
+/* ── Pulse red ──────────────────────────────────────────────────────────────── */
+@keyframes pulse-red {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(229, 9, 20, 0.7); }
+  50%       { box-shadow: 0 0 0 8px rgba(229, 9, 20, 0); }
+}
+.pulse-red { animation: pulse-red 2s infinite; }
+
+
+/* ════════════════════════════════════════════════════════════════════════════
+   AUTH PAGES — Sign In & Sign Up
+   Full-page layout: background image fills viewport, content scrolls on top
+   ════════════════════════════════════════════════════════════════════════════ */
+
+/* Root wrapper — fills full viewport, flex column, clips overflow */
+.auth-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #070709; /* fallback */
+}
+
+/* ── Cinematic movie-wall background ────────────────────────────────────────── */
+/* Uses ::before pseudo-element so it never competes with content stacking */
+.auth-page::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url('/cinema_bg.png');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  filter: brightness(0.45) saturate(1.25);
+  transform: scale(1.05);
+  z-index: 0;
+}
+
+/* ── Dark vignette overlay ──────────────────────────────────────────────────── */
+.auth-page::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at center, transparent 30%, rgba(5,5,10,0.75) 100%),
+    linear-gradient(
+      to bottom,
+      rgba(5,5,10,0.4)  0%,
+      rgba(5,5,10,0.25) 35%,
+      rgba(5,5,10,0.55) 70%,
+      rgba(5,5,10,0.97) 100%
+    );
+  z-index: 1;
+}
+
+/* ── All direct children of .auth-page sit above the pseudo overlays ─────── */
+.auth-header,
+.auth-main,
+.auth-footer {
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────────── */
+.auth-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 48px;
+  flex-shrink: 0;
+}
+
+/* ── CINEMA+ logo ────────────────────────────────────────────────────────────── */
+.cinema-logo {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: 1.7rem;
+  letter-spacing: -0.01em;
+  color: #e50914;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  user-select: none;
+}
+.cinema-logo:hover { opacity: 0.82; }
+
+/* Sign In link in header (sign-up page) */
+.auth-header-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #f1f1f1;
+  text-decoration: none;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 6px;
+  padding: 8px 22px;
+  transition: background 0.2s, border-color 0.2s;
+}
+.auth-header-link:hover {
+  background: rgba(255,255,255,0.13);
+  border-color: rgba(255,255,255,0.25);
+}
+
+/* ── Main content area ──────────────────────────────────────────────────────── */
+.auth-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px 40px;
+  /* Ensure content never hides behind pseudo overlays */
+  isolation: isolate;
+}
+
+/* Sign-up variant: top-aligned so hero text + card are visible */
+.auth-main--signup {
+  justify-content: flex-start;
+  padding-top: 16px;
+}
+
+/* ── Sign-up hero headline ──────────────────────────────────────────────────── */
+.signup-hero-text {
+  text-align: center;
+  margin-bottom: 28px;
+  max-width: 700px;
+  width: 100%;
+}
+.signup-hero-text h1 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 4.5vw, 3rem);
+  line-height: 1.18;
+  color: #ffffff;
+  text-shadow: 0 2px 32px rgba(0,0,0,0.7);
+}
+.signup-hero-text p {
+  margin-top: 10px;
+  color: rgba(241,241,241,0.68);
+  font-size: 0.98rem;
+}
+
+/* ── Auth card ──────────────────────────────────────────────────────────────── */
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(14, 14, 20, 0.90);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 36px 36px 32px;
+  box-shadow:
+    0 4px 6px rgba(0,0,0,0.4),
+    0 24px 60px rgba(0,0,0,0.65),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+/* Wider card for sign-up (still a bit wider for the 2-col row) */
+.auth-card--signup {
+  max-width: 520px;
+}
+
+/* ── Sign-in title ──────────────────────────────────────────────────────────── */
+.auth-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 2.1rem;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 26px;
+  letter-spacing: -0.02em;
+}
+
+/* ── Form stack ─────────────────────────────────────────────────────────────── */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Field wrapper ───────────────────────────────────────────────────────────── */
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ── Label ──────────────────────────────────────────────────────────────────── */
+.auth-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: rgba(241,241,241,0.50);
+  text-transform: uppercase;
+}
+
+/* ── Text input ─────────────────────────────────────────────────────────────── */
+.auth-input {
+  width: 100%;
+  background: rgba(255,255,255,0.055);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 6px;
+  padding: 12px 14px;
+  color: #f1f1f1;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.925rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  /* prevent any inherited browser styles from causing size jumps */
+  appearance: none;
+  -webkit-appearance: none;
+}
+.auth-input::placeholder { color: rgba(255,255,255,0.25); }
+.auth-input:focus {
+  border-color: rgba(229,9,20,0.65);
+  background: rgba(255,255,255,0.085);
+  box-shadow: 0 0 0 3px rgba(229,9,20,0.13);
+}
+.auth-input--error {
+  border-color: rgba(239,68,68,0.70) !important;
+}
+
+/* ── Password input wrapper ─────────────────────────────────────────────────── */
+.auth-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.auth-input-wrap .auth-input {
+  padding-right: 44px;
+  /* keep full width inside wrapper */
+  flex: 1;
+}
+
+/* ── Eye toggle ─────────────────────────────────────────────────────────────── */
+.auth-eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: rgba(255,255,255,0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 0;
+  transition: color 0.2s;
+}
+.auth-eye:hover { color: rgba(255,255,255,0.78); }
+.auth-eye svg { width: 18px; height: 18px; }
+
+/* ── Inline error text ──────────────────────────────────────────────────────── */
+.auth-error {
+  font-size: 0.74rem;
+  color: #ef4444;
+  padding-left: 2px;
+  margin-top: 2px;
+}
+
+/* ── Password strength meter ────────────────────────────────────────────────── */
+.pw-strength {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+.pw-strength-bars {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+}
+.pw-bar {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  transition: background 0.3s;
+}
+.pw-strength-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  min-width: 72px;
+  text-align: right;
+  transition: color 0.3s;
+}
+
+/* ── Forgot-password row ────────────────────────────────────────────────────── */
+.auth-forgot-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -4px;
+}
+.auth-forgot {
+  font-size: 0.8rem;
+  color: rgba(241,241,241,0.50);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.auth-forgot:hover { color: #f1f1f1; }
+
+/* ── Primary CTA button ─────────────────────────────────────────────────────── */
+.auth-btn-primary {
+  width: 100%;
+  padding: 14px;
+  background: #e50914;
+  color: #ffffff;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.025em;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 18px rgba(229,9,20,0.35);
+  margin-top: 4px;
+}
+.auth-btn-primary:hover:not(:disabled) {
+  background: #c5070f;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 28px rgba(229,9,20,0.52);
+}
+.auth-btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 3px 10px rgba(229,9,20,0.3);
+}
+.auth-btn-primary:disabled { opacity: 0.58; cursor: not-allowed; }
+
+/* ── Loading spinner ────────────────────────────────────────────────────────── */
+@keyframes auth-spin { to { transform: rotate(360deg); } }
+.auth-spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2.5px solid rgba(255,255,255,0.28);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: auth-spin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+/* ── Switch link (sign in ↔ sign up) ────────────────────────────────────────── */
+.auth-switch {
+  text-align: center;
+  font-size: 0.875rem;
+  color: rgba(241,241,241,0.50);
+  margin-top: 22px;
+}
+.auth-switch-link {
+  color: #f1f1f1;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+.auth-switch-link:hover { color: #e50914; }
+
+/* ── Terms text ─────────────────────────────────────────────────────────────── */
+.auth-terms {
+  text-align: center;
+  font-size: 0.77rem;
+  color: rgba(241,241,241,0.38);
+  line-height: 1.65;
+}
+.auth-terms-link {
+  color: rgba(241,241,241,0.60);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+.auth-terms-link:hover { color: #f1f1f1; }
+
+/* ════════════════════════════════════════════════════════════════════════════
+   ERROR / SUCCESS BANNER
+   ════════════════════════════════════════════════════════════════════════════ */
+.auth-banner {
+  border-radius: 8px;
+  padding: 11px 14px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+.auth-banner--error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #fca5a5;
+}
+.auth-banner--success {
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #86efac;
+}
+
+/* ── Auth subtitle ───────────────────────────────────────────────────────────── */
+.auth-subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: rgba(241,241,241,0.48);
+  margin-top: -12px;
+  margin-bottom: 4px;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   FORGOT-PASSWORD MODAL
+   ════════════════════════════════════════════════════════════════════════════ */
+.auth-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.auth-modal {
+  position: relative;
+  background: rgba(14, 14, 20, 0.97);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 14px;
+  padding: 36px 32px 30px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.8);
+}
+.auth-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.35);
+  font-size: 1rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+}
+.auth-modal-close:hover { color: #fff; background: rgba(255,255,255,0.07); }
+.auth-modal-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #f1f1f1;
+  margin-bottom: 20px;
+}
+.auth-modal-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  color: rgba(241,241,241,0.75);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.auth-modal-icon { font-size: 2.2rem; }
+.auth-modal-success strong { color: #f1f1f1; }
+
+/* ════════════════════════════════════════════════════════════════════════════
+   SIGN-UP SPECIFIC
+   ════════════════════════════════════════════════════════════════════════════ */
+.signup-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   AUTH FOOTER
+   ════════════════════════════════════════════════════════════════════════════ */
+.auth-footer {
+  position: relative;
+  z-index: 2;
+  background: rgba(5,5,10,0.97);
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding: 28px 48px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+.auth-footer-brand {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  color: #e8e8e8;
+  letter-spacing: 0.06em;
+}
+.auth-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px 22px;
+}
+.auth-footer-links a {
+  font-size: 0.76rem;
+  color: rgba(241,241,241,0.42);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.auth-footer-links a:hover { color: rgba(241,241,241,0.78); }
+.auth-footer-copy {
+  font-size: 0.7rem;
+  color: rgba(241,241,241,0.26);
+  text-align: center;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   RESPONSIVE
+   ════════════════════════════════════════════════════════════════════════════ */
+@media (max-width: 640px) {
+  .auth-header  { padding: 16px 20px; }
+  .cinema-logo  { font-size: 1.4rem; }
+  .auth-card    { padding: 24px 18px 22px; }
+  .auth-title   { font-size: 1.75rem; margin-bottom: 20px; }
+  .signup-row   { grid-template-columns: 1fr; }
+  .auth-card--signup { max-width: 100%; }
+  .auth-footer  { padding: 22px 20px 18px; }
+  .auth-modal   { padding: 28px 20px 24px; }
+}
+
+
+
+

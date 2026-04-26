@@ -1,0 +1,218 @@
+[
+  {
+    "imdbID": "hw_001", "Title": "No Escape", "Year": "2015", "Industry": "Hollywood",
+    "Category": "Action", "Genre": "Action, Thriller", "Language": "English",
+    "Director": "John Erick Dowdle", "Actors": "Owen Wilson, Lake Bell, Pierce Brosnan",
+    "Plot": "An American businessman and his family relocate to Southeast Asia, only to find themselves caught in the middle of a violent political uprising.",
+    "Runtime": "103 min", "Rated": "R", "imdbRating": "7.0", "Country": "USA",
+    "Poster": "https://image.tmdb.org/t/p/w500/jIXZEvL4dmgkjyhD5JUDeOaASKB.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=oBhen3NXMRc",
+    "Type": "movie", "Released": "26 Aug 2015", "Ratings": [{"Source":"IMDb","Value":"7.0/10"}]
+  },
+  {
+    "imdbID": "hw_002", "Title": "A Fantastic Fear of Everything", "Year": "2012", "Industry": "Hollywood",
+    "Category": "Comedy", "Genre": "Comedy, Thriller", "Language": "English",
+    "Director": "Crispian Mills", "Actors": "Simon Pegg, Clare Higgins, Paul Freeman",
+    "Plot": "A children's author turned crime novelist becomes increasingly paranoid and fearful after researching Victorian murderers.",
+    "Runtime": "100 min", "Rated": "NR", "imdbRating": "5.8", "Country": "UK",
+    "Poster": "https://image.tmdb.org/t/p/w500/sMZyKSo8b47VW1h2zjjGUZIefV1.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=EUiJ9rAg8R8",
+    "Type": "movie", "Released": "10 Feb 2012", "Ratings": [{"Source":"IMDb","Value":"5.8/10"}]
+  },
+  {
+  "imdbID": "tt0119141",
+  "Title": "Fools Rush In",
+  "Year": "1997",
+  "Industry": "Hollywood",
+  "Category": "RomCom",
+  "Genre": "Romance, Comedy",
+  "Language": "English",
+  "Director": "Andy Tennant",
+  "Actors": "Matthew Perry, Salma Hayek",
+  "Plot": "After a one-night stand in Las Vegas, a conservative New York architect and a free-spirited Mexican-American woman rush into marriage when she becomes pregnant, leading to cultural clashes and unexpected love.",
+  "Runtime": "109 min",
+  "Rated": "PG-13",
+  "imdbRating": "6.1",
+  "Country": "USA",
+  "Poster": "https://th.bing.com/th/id/OIP.2nm_qJkp-RXmocH-Wp-9gQHaJQ?w=141&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+  "youtubeUrl": "https://www.youtube.com/watch?v=QlxUe2CYnLE",
+  "Type": "movie",
+  "Released": "14 Feb 1997",
+  "Ratings": [
+    {
+      "Source": "IMDb",
+      "Value": "6.1/10"
+    }
+  ]
+  },
+  {
+    "imdbID": "hw_004", "Title": "They Trained Him to Kill", "Year": "2018", "Industry": "Hollywood",
+    "Category": "Thriller", "Genre": "Action, Thriller", "Language": "English",
+    "Director": "David Worth", "Actors": "Lorenzo Lamas, Leo Rossi",
+    "Plot": "A soldier trained as the ultimate weapon goes rogue and must be stopped before he causes more destruction.",
+    "Runtime": "90 min", "Rated": "R", "imdbRating": "5.5", "Country": "USA",
+    "Poster": "https://i.ytimg.com/vi/AQUZcCEl958/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=SDNK8lT0lxs",
+    "Type": "movie", "Released": "2018", "Ratings": [{"Source":"IMDb","Value":"5.5/10"}]
+  },
+  {
+    "imdbID": "hw_005", "Title": "The Good Heart", "Year": "2009", "Industry": "Hollywood",
+    "Category": "Drama", "Genre": "Drama, Comedy", "Language": "English",
+    "Director": "Dagur Kari", "Actors": "Brian Cox, Paul Dano, Isild Le Besco",
+    "Plot": "An ill-tempered bar owner takes in a young homeless man and reluctantly mentors him to eventually take over his beloved bar.",
+    "Runtime": "95 min", "Rated": "PG-13", "imdbRating": "6.9", "Country": "Iceland, USA",
+    "Poster": "https://image.tmdb.org/t/p/w500/cSoUB8SFcVNaCFs1b3dTN3niYck.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=SO0mWjS28mE&t=294s",
+    "Type": "movie", "Released": "15 Oct 2009", "Ratings": [{"Source":"IMDb","Value":"6.9/10"}]
+  },
+  {
+    "imdbID": "bw_001", "Title": "Commando", "Year": "2013", "Industry": "Bollywood",
+    "Category": "Action", "Genre": "Action, Thriller", "Language": "Hindi",
+    "Director": "Vipul Shah", "Actors": "Vidyut Jammwal, Pooja Chopra, Jaideep Ahlawat",
+    "Plot": "An Indian commando on leave rescues a girl being pursued by a corrupt politician and his henchmen.",
+    "Runtime": "134 min", "Rated": "U/A", "imdbRating": "7.2", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/atBgLfwxFERXExObsqK1jFoCTZ.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=TBydatrSfu0",
+    "Type": "movie", "Released": "01 Feb 2013", "Ratings": [{"Source":"IMDb","Value":"7.2/10"}]
+  },
+  {
+    "imdbID": "bw_002", "Title": "Bhagam Bhag", "Year": "2006", "Industry": "Bollywood",
+    "Category": "Comedy", "Genre": "Comedy, Action", "Language": "Hindi",
+    "Director": "Priyadarshan", "Actors": "Akshay Kumar, Govinda, Paresh Rawal, Lara Dutta",
+    "Plot": "Two theatrical troupe managers accidentally get caught up in a murder mystery while on a London trip.",
+    "Runtime": "153 min", "Rated": "U/A", "imdbRating": "6.8", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/wJqdwEgMiMzU0zIEnKBWEbTfeUS.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=zloKjQXmwhE",
+    "Type": "movie", "Released": "22 Dec 2006", "Ratings": [{"Source":"IMDb","Value":"6.8/10"}]
+  },
+  {
+    "imdbID": "bw_003", "Title": "Love Aaj Kal", "Year": "2009", "Industry": "Bollywood",
+    "Category": "RomCom", "Genre": "Romance, Drama", "Language": "Hindi",
+    "Director": "Imtiaz Ali", "Actors": "Saif Ali Khan, Deepika Padukone, Rishi Kapoor",
+    "Plot": "Two parallel love stories from different eras explore how relationships have changed over time.",
+    "Runtime": "133 min", "Rated": "U/A", "imdbRating": "7.0", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/36hkylLil37eF45uIeSTe31NRVq.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=rzaxbBJdSCY",
+    "Type": "movie", "Released": "31 Jul 2009", "Ratings": [{"Source":"IMDb","Value":"7.0/10"}]
+  },
+  {
+    "imdbID": "bw_004", "Title": "A Wednesday", "Year": "2008", "Industry": "Bollywood",
+    "Category": "Thriller", "Genre": "Thriller, Drama", "Language": "Hindi",
+    "Director": "Neeraj Pandey", "Actors": "Naseeruddin Shah, Anupam Kher, Jimmy Shergill",
+    "Plot": "A common man calls the Mumbai Police Commissioner with a bomb threat and a list of demands, keeping the city on edge.",
+    "Runtime": "104 min", "Rated": "U/A", "imdbRating": "8.2", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/gVUSxtJM3arL5VIUIRNYde20EF0.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=zBPMej0QpO0",
+    "Type": "movie", "Released": "05 Sep 2008", "Ratings": [{"Source":"IMDb","Value":"8.2/10"}]
+  },
+  {
+    "imdbID": "bw_005", "Title": "Taare Zameen Par", "Year": "2007", "Industry": "Bollywood",
+    "Category": "Drama", "Genre": "Drama, Family", "Language": "Hindi",
+    "Director": "Aamir Khan", "Actors": "Darsheel Safary, Aamir Khan, Tisca Chopra",
+    "Plot": "An 8-year-old boy with dyslexia struggles in school until an art teacher recognizes his hidden talent and fights for him.",
+    "Runtime": "165 min", "Rated": "U", "imdbRating": "8.4", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/puHRt6Raovm5ujGCdwLWvRv4NHU.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=p2JChobU4Ek",
+    "Type": "movie", "Released": "21 Dec 2007", "Ratings": [{"Source":"IMDb","Value":"8.4/10"}]
+  },
+  {
+    "imdbID": "tw_001", "Title": "Sarrainodu", "Year": "2016", "Industry": "Tollywood",
+    "Category": "Action", "Genre": "Action, Romance", "Language": "Telugu",
+    "Director": "Boyapati Srinu", "Actors": "Allu Arjun, Rakul Preet Singh, Catherine Tresa",
+    "Plot": "A fierce, no-nonsense man who fights for the oppressed falls in love while dealing with a powerful adversary.",
+    "Runtime": "158 min", "Rated": "U/A", "imdbRating": "7.4", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/dYOlnzv8LmirzwtbXTU4ROGIebv.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=0b8OvRCrLms",
+    "Type": "movie", "Released": "14 Apr 2016", "Ratings": [{"Source":"IMDb","Value":"7.4/10"}]
+  },
+  {
+    "imdbID": "tw_002", "Title": "Jathi Ratnalu", "Year": "2021", "Industry": "Tollywood",
+    "Category": "Comedy", "Genre": "Comedy, Crime", "Language": "Telugu",
+    "Director": "Anudeep K.V.", "Actors": "Naveen Polishetty, Priyadarshi, Rahul Ramakrishna",
+    "Plot": "Three blundering friends accidentally become prime suspects in a political murder case and must prove their innocence.",
+    "Runtime": "148 min", "Rated": "U/A", "imdbRating": "8.2", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/7MzvmgHRmhbJH1UZJhRCkAtxvEy.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=4MRQ79EspCA",
+    "Type": "movie", "Released": "11 Mar 2021", "Ratings": [{"Source":"IMDb","Value":"8.2/10"}]
+  },
+  {
+    "imdbID": "tw_003", "Title": "Geetha Govindam", "Year": "2018", "Industry": "Tollywood",
+    "Category": "RomCom", "Genre": "Romance, Comedy", "Language": "Telugu",
+    "Director": "Parasuram", "Actors": "Vijay Deverakonda, Rashmika Mandanna",
+    "Plot": "A carefree college lecturer accidentally gets a girl in trouble and must win her trust before her brothers find out.",
+    "Runtime": "141 min", "Rated": "U/A", "imdbRating": "7.8", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/sTreb0ajewXqeIqAyZ0IWtafoB5.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=omSw8I20aqw",
+    "Type": "movie", "Released": "15 Aug 2018", "Ratings": [{"Source":"IMDb","Value":"7.8/10"}]
+  },
+  {
+    "imdbID": "tw_004", "Title": "Kshanam", "Year": "2016", "Industry": "Tollywood",
+    "Category": "Thriller", "Genre": "Thriller, Mystery", "Language": "Telugu",
+    "Director": "Ravikanth Perepu", "Actors": "Adivi Sesh, Adah Sharma, Anasuya Bharadwaj",
+    "Plot": "A man trying to get over a breakup gets drawn into a desperate search for his ex-girlfriend's missing daughter.",
+    "Runtime": "115 min", "Rated": "U/A", "imdbRating": "8.3", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/j3ioiA4N4cQ0L5ALZuRpsZPP2eD.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=goCOyBmE5x8",
+    "Type": "movie", "Released": "04 Mar 2016", "Ratings": [{"Source":"IMDb","Value":"8.3/10"}]
+  },
+  {
+    "imdbID": "tw_005", "Title": "Maharshi", "Year": "2019", "Industry": "Tollywood",
+    "Category": "Drama", "Genre": "Drama, Action", "Language": "Telugu",
+    "Director": "Vamshi Paidipally", "Actors": "Mahesh Babu, Pooja Hegde, Allari Naresh",
+    "Plot": "A highly successful NRI returns to India to reconnect with his roots and ends up transforming a drought-stricken village.",
+    "Runtime": "175 min", "Rated": "U", "imdbRating": "7.4", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/pV6xLQh54ga8oaQqJtUqLp12LwQ.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=VI9B05tnuQ8",
+    "Type": "movie", "Released": "09 May 2019", "Ratings": [{"Source":"IMDb","Value":"7.4/10"}]
+  },
+  {
+    "imdbID": "ta_001", "Title": "Singam", "Year": "2010", "Industry": "Tamil",
+    "Category": "Action", "Genre": "Action, Crime", "Language": "Tamil",
+    "Director": "Hari", "Actors": "Suriya, Anushka Shetty, Prakash Raj",
+    "Plot": "A fearless, lion-hearted police officer moves to a new town and takes on a powerful smuggling kingpin.",
+    "Runtime": "175 min", "Rated": "U/A", "imdbRating": "7.6", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/g7bsLSuEg3FuCY1o7uSzbxMUJLB.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=krpstLnsShg",
+    "Type": "movie", "Released": "30 Apr 2010", "Ratings": [{"Source":"IMDb","Value":"7.6/10"}]
+  },
+  {
+    "imdbID": "ta_002", "Title": "Boss Engira Bhaskaran", "Year": "2010", "Industry": "Tamil",
+    "Category": "Comedy", "Genre": "Comedy, Romance", "Language": "Tamil",
+    "Director": "M. Rajesh", "Actors": "Arya, Nayanthara, Santhanam",
+    "Plot": "A lazy, pampered young man falls for a girl and must completely change his ways to win her over.",
+    "Runtime": "143 min", "Rated": "U", "imdbRating": "7.3", "Country": "India",
+    "Poster": "/poster_boss_engira.png",
+    "youtubeUrl": "https://www.youtube.com/watch?v=6mbvEVxVUk4",
+    "Type": "movie", "Released": "14 Jan 2010", "Ratings": [{"Source":"IMDb","Value":"7.3/10"}]
+  },
+  {
+    "imdbID": "ta_003", "Title": "OK Kanmani", "Year": "2015", "Industry": "Tamil",
+    "Category": "RomCom", "Genre": "Romance, Drama", "Language": "Tamil",
+    "Director": "Mani Ratnam", "Actors": "Dulquer Salmaan, Nithya Menen, Prakash Raj",
+    "Plot": "Two ambitious young professionals in Mumbai fall in love but resist commitment, staying together without marriage.",
+    "Runtime": "140 min", "Rated": "U", "imdbRating": "8.1", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/dup1prHufHMpD3Z3MkCkbxCuFlI.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=UFQ_upuAgiw",
+    "Type": "movie", "Released": "17 Apr 2015", "Ratings": [{"Source":"IMDb","Value":"8.1/10"}]
+  },
+  {
+    "imdbID": "ta_004", "Title": "Ratsasan", "Year": "2018", "Industry": "Tamil",
+    "Category": "Thriller", "Genre": "Thriller, Crime, Horror", "Language": "Tamil",
+    "Director": "Ram Kumar", "Actors": "Vishnu Vishal, Amala Paul, Saravanan",
+    "Plot": "An aspiring filmmaker joins the police and hunts down a psychopathic serial killer who targets schoolgirls.",
+    "Runtime": "167 min", "Rated": "U/A", "imdbRating": "8.4", "Country": "India",
+    "Poster": "/poster_ratsasan.png",
+    "youtubeUrl": "https://www.youtube.com/watch?v=fm2rfAhyv2o",
+    "Type": "movie", "Released": "05 Oct 2018", "Ratings": [{"Source":"IMDb","Value":"8.4/10"}]
+  },
+  {
+    "imdbID": "ta_005", "Title": "Asuran", "Year": "2019", "Industry": "Tamil",
+    "Category": "Drama", "Genre": "Drama, Action", "Language": "Tamil",
+    "Director": "Vetrimaaran", "Actors": "Dhanush, Manju Warrier, Pasupathy",
+    "Plot": "A meek farmer's past catches up with him when his hot-headed son kills an upper-caste man, forcing the family to flee.",
+    "Runtime": "141 min", "Rated": "A", "imdbRating": "8.5", "Country": "India",
+    "Poster": "https://image.tmdb.org/t/p/w500/Elnp3XrAlMM30dil8rbL7D9XeP.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=XgJ2GWWX6q0",
+    "Type": "movie", "Released": "04 Oct 2019", "Ratings": [{"Source":"IMDb","Value":"8.5/10"}]
+  }
+]
